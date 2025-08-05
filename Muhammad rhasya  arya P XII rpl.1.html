@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Muhammad Rhasyah A.P KELAS 12</title>
+    <style>
+        /* Tema Umum */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff8e1;
+            color: #7a6000;
+        }
+
+        /* Navigasi Gold */
+        nav {
+            background-color: #d4af37;
+            padding: 15px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Judul */
+        h1 {
+            text-align: center;
+            color: #b8860b;
+            margin-top: 30px;
+        }
+
+        /* Form */
+        form {
+            max-width: 600px;
+            margin: 30px auto;
+            background-color: #fffbe6;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+        }
+
+        label,
+        input,
+        select,
+        textarea {
+            display: block;
+            width: 100%;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        input,
+        select,
+        textarea {
+            padding: 10px;
+            border: 1px solid #d4af37;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 60px;
+        }
+
+        button {
+            background-color: #d4af37;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #b38b00;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigasi -->
+    <nav>
+        <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#">Menu Kue</a></li>
+            <li><a href="#">Pesanan</a></li>
+            <li><a href="#">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <h1>Aca Cake</h1>
+
+    <form action="" method="POST" enctype="multipart/form-data">
+        <label for="nama">Nama:</label>
+        <input type="text" name="nama_produk" id="nama" required>
+
+        <label for="kategori">Jenis Kue:</label>
+        <select name="kategori" id="kategori" required>
+            <option value="" disabled selected>Pilih Kategori</option>
+            <option value="Kue Ulang Tahun">Kue Ulang Tahun </option>
+            <option value="Bolu Ketan Susu">Bolu Ketan Susu</option>
+            <option value="Brownis Lumer">Brownis Lumer</option>
+            <option value="Lapis Legit">Lapis Legit</option>
+            <option value="Bolu Kukus Keju">Bolu Kukus Keju</option>
+            <option value="Bika Ambon">Bika Ambon</option>
+        </select>
+
+        <label for="karakter">Request Karakter Kue:</label>
+        <textarea name="karakter_kue" id="karakter" required></textarea>
+
+        <label for="nohp">Nomor HP:</label>
+        <input type="number" name="nomor_hp" id="nohp" required>
+
+        <label for="pesan">Pesan untuk Penjual:</label>
+        <textarea name="pesan" id="pesan" required></textarea>
+
+        <label for="jumlah">Jumlah Pemesanan:</label>
+        <input type="number" name="stok" id="jumlah" required>
+
+        <button type="submit" name="submit">Aca Nyebelin</button>
+    </form>
+
+</body>
+</html>
